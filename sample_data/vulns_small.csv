@@ -1,0 +1,16 @@
+cve_id,title,cvss,epss,epss_previous,asset_name,asset_criticality,internet_facing,asset_owner,business_unit,first_seen
+CVE-2021-44228,Log4j RCE,10.0,0.97,,payment-gateway-01,5,true,Infra Team,Finance,2026-07-20
+CVE-2023-23397,Outlook Elevation of Privilege,8.0,0.5,0.05,mail-relay-02,4,true,Infra Team,Finance,2026-07-22
+CVE-2021-34527,PrintNightmare Windows Print Spooler RCE,8.8,0.45,,print-server-01,4,false,Desktop Support,Engineering,2026-07-24
+CVE-2020-0796,Windows SMBv3 compression RCE,8.8,0.45,,print-server-02,4,false,Desktop Support,Engineering,2026-07-26
+CVE-2017-0144,EternalBlue SMBv1 RCE,8.1,,,file-share-03,3,true,Infra Team,Engineering,2026-07-28
+CVE-2021-41773,Apache HTTP Server path traversal,7.5,,,intranet-wiki,2,false,AppSec,HR,2026-07-30
+CVE-2019-5418,Ruby on Rails file content disclosure,5.0,0.02,,hr-portal,1,false,AppSec,HR,2026-08-01
+CVE-2016-10033,PHPMailer remote code execution,4.3,0.01,,ci-runner-04,1,false,AppSec,Engineering,2026-08-03
+CVE-2020-1472,Zerologon Netlogon privilege escalation,10.0,0.81,,dc-primary,5,false,SOC Team,Engineering,2026-08-05
+CVE-2021-26855,Exchange Server SSRF (ProxyLogon),9.8,0.72,,exchange-01,5,true,Infra Team,Finance,2026-08-07
+CVE-2022-30190,Follina MSDT remote code execution,7.8,0.33,,workstation-finance-12,3,false,Desktop Support,Finance,2026-08-09
+CVE-2019-19781,Citrix ADC/NetScaler remote code execution,9.8,0.88,,vpn-gateway,5,true,SOC Team,Engineering,2026-08-11
+CVE-2017-5638,Apache Struts2 remote code execution,9.0,0.38,0.03,catalog-api,3,true,AppSec,Engineering,2026-08-13
+CVE-2015-1635,HTTP.sys remote code execution,7.8,0.22,0.05,legacy-iis,2,false,SOC Team,HR,2026-08-14
+CVE-2019-0708,BlueKeep RDP remote code execution,9.8,0.55,,jump-host-01,4,true,SOC Team,Engineering,2026-08-16

@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Owlert — Vulnerability Prioritization</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="shell nav-collapsed">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <button type="button" id="nav-toggle" class="owl-toggle" aria-expanded="false" aria-controls="sidebar-nav" aria-label="Open navigation" title="Open navigation">
+          <svg class="owl-mark" viewBox="0 0 64 64" aria-hidden="true">
+            <ellipse cx="32" cy="54" rx="12" ry="8" fill="#1a1e28" stroke="#7b6cf6" stroke-width="1.6"/>
+            <g class="owl-head">
+              <path d="M18 16 L10 4 L24 12 Z" fill="#7b6cf6"/>
+              <path d="M46 16 L54 4 L40 12 Z" fill="#7b6cf6"/>
+              <ellipse cx="32" cy="36" rx="20" ry="19" fill="#1a1e28" stroke="#7b6cf6" stroke-width="2.4"/>
+              <g class="owl-eye">
+                <circle class="owl-eye-white" cx="24" cy="34" r="7.4" fill="#f4f6fb"/>
+                <circle class="owl-pupil" cx="25.4" cy="34.5" r="3.1" fill="#12151c"/>
+              </g>
+              <g class="owl-eye">
+                <circle class="owl-eye-white" cx="40" cy="34" r="7.4" fill="#f4f6fb"/>
+                <circle class="owl-pupil" cx="41.4" cy="34.5" r="3.1" fill="#12151c"/>
+              </g>
+              <path d="M32 39 L36.5 46 L27.5 46 Z" fill="#7b6cf6"/>
+            </g>
+          </svg>
+        </button>
+        <div class="sidebar-brand-text">
+          <h1>Owlert</h1>
+          <p>Vulnerability Prioritization</p>
+        </div>
+      </div>
+      <nav id="sidebar-nav" class="sidebar-nav" aria-label="Primary">
+        <button type="button" class="nav-item active" data-page="dashboard" title="Dashboard">
+          <img class="nav-icon" src="/static/icons/dashboard-navigation.png" alt="" />
+          <span class="nav-label">Dashboard</span>
+        </button>
+        <button type="button" class="nav-item" data-page="vulnerabilities" title="Vulnerabilities">
+          <img class="nav-icon" src="/static/icons/shield-navigation.png" alt="" />
+          <span class="nav-label">Vulnerabilities</span>
+        </button>
+        <button type="button" class="nav-item" data-page="sources" title="Sources">
+          <img class="nav-icon" src="/static/icons/source-navigation.png" alt="" />
+          <span class="nav-label">Sources</span>
+        </button>
+        <button type="button" class="nav-item" data-page="trends" title="Risk Trends">
+          <img class="nav-icon" src="/static/icons/trend-navigation.png" alt="" />
+          <span class="nav-label">Risk Trends</span>
+        </button>
+        <button type="button" class="nav-item" data-page="owlie" title="Ask Owlie">
+          <img class="nav-icon" src="/static/icons/ai-navigation.png" alt="" />
+          <span class="nav-label">Ask Owlie</span>
+        </button>
+        <button type="button" class="nav-item" data-page="alerts" title="Alerts">
+          <img class="nav-icon" src="/static/icons/alert-navigation.png" alt="" />
+          <span class="nav-label">Alerts</span>
+        </button>
+        <button type="button" class="nav-item" data-page="reports" title="Reports">
+          <img class="nav-icon" src="/static/icons/report-navigation.png" alt="" />
+          <span class="nav-label">Reports</span>
+        </button>
+        <button type="button" class="nav-item" data-page="settings" title="Settings">
+          <img class="nav-icon" src="/static/icons/settings-navigation.png" alt="" />
+          <span class="nav-label">Settings</span>
+        </button>
+      </nav>
+      <div class="sidebar-foot"></div>
+    </aside>
+
+    <div class="app-main has-table">
+      <header class="page-header">
+        <div>
+          <h2 id="page-title">Dashboard</h2>
+          <p id="page-sub">Unified vulnerability view.</p>
+        </div>
+        <div id="source-chips" class="source-chips hidden" aria-label="Enrichment source status"></div>
+      </header>
+      <div id="banner" class="banner hidden" role="alert"></div>
+
+      <div id="metrics-dock">
+        <div class="metrics-row">
+          <article class="metric-card">
+            <div class="ring-stack">
+              <svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
+                <circle class="ring-track" cx="60" cy="60" r="48" />
+                <circle id="ring-total" class="ring-arc purple" cx="60" cy="60" r="48" />
+              </svg>
+              <svg class="ring-icon" viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M16 4.2 L25.2 8 v8.2 c0 5.4-3.7 9.6-9.2 11.4 C10.5 25.8 6.8 21.6 6.8 16.2 V8 Z" fill="none" stroke="#8a53e6" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M11.2 16.1 L14.4 19.2 L21 12.6" fill="none" stroke="#8a53e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="metric-copy">
+              <span class="stat-label">Total</span>
+              <span id="stat-total" class="stat-value">0</span>
+            </div>
+          </article>
+          <article class="metric-card">
+            <div class="ring-stack">
+              <svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
+                <circle class="ring-track" cx="60" cy="60" r="48" />
+                <circle id="ring-prioritized" class="ring-arc critical" cx="60" cy="60" r="48" />
+              </svg>
+              <svg class="ring-icon" viewBox="0 0 32 32" aria-hidden="true">
+                <circle cx="16" cy="16" r="10.2" fill="none" stroke="#f24139" stroke-width="2"/>
+                <path d="M16 9.6 v7.2" fill="none" stroke="#f24139" stroke-width="2.2" stroke-linecap="round"/>
+                <circle cx="16" cy="21.6" r="1.35" fill="#f24139"/>
+              </svg>
+            </div>
+            <div class="metric-copy">
+              <span class="stat-label">prioritized</span>
+              <span id="stat-prioritized" class="stat-value">0</span>
+            </div>
+          </article>
+          <article class="metric-card">
+            <div class="ring-stack">
+              <svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
+                <circle class="ring-track" cx="60" cy="60" r="48" />
+                <circle id="ring-kev" class="ring-arc high" cx="60" cy="60" r="48" />
+              </svg>
+              <svg class="ring-icon" viewBox="0 0 32 32" aria-hidden="true">
+                <ellipse cx="16" cy="18.2" rx="5.1" ry="6.4" fill="none" stroke="#f48521" stroke-width="1.9"/>
+                <path d="M16 11.8 v12.8" fill="none" stroke="#f48521" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="16" cy="9.6" r="2.5" fill="none" stroke="#f48521" stroke-width="1.8"/>
+                <path d="M14.4 7.4 L12.6 4.8 M17.6 7.4 L19.4 4.8" fill="none" stroke="#f48521" stroke-width="1.6" stroke-linecap="round"/>
+                <path d="M11.2 14.4 H6.6 M11.1 18.2 H6.2 M11.4 21.8 L7.4 24.2 M20.8 14.4 H25.4 M20.9 18.2 H25.8 M20.6 21.8 L24.6 24.2" fill="none" stroke="#f48521" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="metric-copy">
+              <span class="stat-label">kev</span>
+              <span id="stat-kev" class="stat-value">0</span>
+            </div>
+          </article>
+          <article class="metric-card gauge-card">
+            <div class="ring-stack">
+              <svg class="ring gauge" viewBox="0 0 120 120" aria-hidden="true">
+                <circle class="ring-track thick" cx="60" cy="60" r="46" />
+                <circle id="ring-risk" class="ring-arc risk thick" cx="60" cy="60" r="46" />
+              </svg>
+              <svg class="ring-icon" viewBox="0 0 32 32" aria-hidden="true">
+                <rect x="5.2" y="15" width="4" height="11.2" rx="1.1" fill="#fbbf24"/>
+                <rect x="11.1" y="19.2" width="4" height="7" rx="1.1" fill="#fbbf24"/>
+                <rect x="17" y="11.2" width="4" height="15" rx="1.1" fill="#fbbf24"/>
+                <rect x="22.9" y="6.6" width="4" height="19.6" rx="1.1" fill="#fbbf24"/>
+              </svg>
+            </div>
+            <div class="metric-copy">
+              <span class="stat-label">risk score</span>
+              <span id="stat-avg-score" class="stat-value">0</span>
+            </div>
+          </article>
+        </div>
+        <div class="meta-pills">
+          <span>Critical <strong id="stat-critical">0</strong></span>
+          <span>High <strong id="stat-high">0</strong></span>
+          <span>Rising Risk <strong id="stat-rising">0</strong></span>
+          <span>Exceptions <strong id="stat-exceptions">0</strong></span>
+        </div>
+      </div>
+
+      <section id="panel-dashboard" class="page-panel" data-page-panel="dashboard">
+        <section id="roi-card" class="panel roi-card hidden" aria-label="Triage ROI">
+          <p id="roi-text"></p>
+        </section>
+        <div class="charts-row">
+          <article class="panel chart-card">
+            <h3 class="section-title">Risk Score Distribution</h3>
+            <div class="donut-wrap">
+              <div class="donut-svg" id="donut-mount"></div>
+              <div id="donut-legend" class="donut-legend"></div>
+            </div>
+          </article>
+          <article class="panel chart-card">
+            <h3 class="section-title">Vulnerabilities Over Time</h3>
+            <div class="window-tabs compact" role="tablist" aria-label="Dashboard timeframe">
+              <button type="button" class="tab window-tab" data-window="day">Day</button>
+              <button type="button" class="tab window-tab active" data-window="week">Week</button>
+              <button type="button" class="tab window-tab" data-window="year">Year</button>
+            </div>
+            <div id="trend-chart" class="trend-chart"></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="panel-trends" class="page-panel hidden" data-page-panel="trends">
+        <p class="muted-copy trend-caption">Red tracks vulnerabilities the algorithm ranks as priority (score ≥ 50). Orange tracks CISA KEV. The line follows when findings first appeared, not a single import timestamp.</p>
+        <div class="window-tabs" role="tablist" aria-label="Trend timeframe">
+          <button type="button" class="tab window-tab" data-window="day">Day</button>
+          <button type="button" class="tab window-tab active" data-window="week">Week</button>
+          <button type="button" class="tab window-tab" data-window="year">Year</button>
+        </div>
+        <article class="panel chart-card">
+          <h3 class="section-title">Vulnerabilities Over Time</h3>
+          <div id="trend-chart-lg" class="trend-chart tall"></div>
+        </article>
+      </section>
+
+      <section id="panel-sources" class="page-panel hidden" data-page-panel="sources">
+        <article class="panel upload-panel" aria-label="Upload scan data">
+          <div class="upload-row">
+            <label class="file-label">
+              <input id="file-input" type="file" accept=".csv,.json,text/csv,application/json" />
+              <span id="file-name">Choose CSV or JSON scan file</span>
+            </label>
+            <button id="upload-btn" type="button" class="btn primary">Upload</button>
+            <button id="load-small" type="button" class="btn">Load small sample</button>
+            <button id="load-scanner" type="button" class="btn">Load scanner-format sample</button>
+            <button id="load-large" type="button" class="btn">Load large sample</button>
+          </div>
+          <div id="live-controls" class="live-controls hidden">
+            <label class="checkbox" title="When checked, live CVSS/EPSS replace values that were already in the upload. KEV always comes from the catalog. Leave unchecked to keep uploaded scores.">
+              <input id="prefer-live" type="checkbox" autocomplete="off" />
+              Overwrite uploaded CVSS/EPSS
+            </label>
+            <button id="enrich-btn" type="button" class="btn primary">Enrich from live sources</button>
+            <button id="refresh-kev-btn" type="button" class="btn">Refresh KEV</button>
+            <button id="load-ids" type="button" class="btn">Load IDs-only sample (live demo)</button>
+          </div>
+          <div id="enrich-progress" class="enrich-progress hidden">
+            <div class="progress-track"><div id="enrich-bar" class="progress-fill"></div></div>
+            <span id="enrich-progress-text"></span>
+          </div>
+        </article>
+      </section>
+
+      <section id="panel-owlie" class="page-panel owlie-page hidden" data-page-panel="owlie">
+        <div id="owlie-hero" class="owlie-hero">
+          <div class="owlie-hello">
+            <svg class="owlie-mark" viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M18 14 L12 4 L22 10 Z" fill="#7b6cf6"/>
+              <path d="M46 14 L52 4 L42 10 Z" fill="#7b6cf6"/>
+              <ellipse cx="32" cy="36" rx="22" ry="20" fill="#1a1e28" stroke="#7b6cf6" stroke-width="2.4"/>
+              <circle cx="24" cy="34" r="8.5" fill="#f4f6fb"/>
+              <circle cx="40" cy="34" r="8.5" fill="#f4f6fb"/>
+              <circle cx="24" cy="34" r="3.6" fill="#12151c"/>
+              <circle cx="40" cy="34" r="3.6" fill="#12151c"/>
+              <path d="M32 40 L36 46 L28 46 Z" fill="#7b6cf6"/>
+            </svg>
+            <h2 id="owlie-greeting">Who-oo’s logged in?</h2>
+          </div>
+        </div>
+        <div id="owlie-messages" class="owlie-messages hidden" aria-live="polite"></div>
+        <p id="owlie-gate" class="muted-copy owlie-gate hidden">Owlie is perched until a Gemini key is configured — see README. You can still type; Send will explain the missing key.</p>
+        <form id="owlie-form" class="owlie-composer">
+          <textarea id="owlie-input" name="owlie-message" rows="2" placeholder="How can I help you today?" autocomplete="off" enterkeyhint="send"></textarea>
+          <div class="owlie-composer-bar">
+            <span class="owlie-chip">Chat</span>
+            <span class="owlie-spacer"></span>
+            <span id="owlie-model" class="owlie-model">Gemini Flash</span>
+            <button type="submit" id="owlie-send" class="owlie-send">Send</button>
+          </div>
+        </form>
+        <button type="button" id="owlie-reset" class="linkish owlie-reset hidden">New perch</button>
+      </section>
+
+      <section id="panel-reports" class="page-panel hidden" data-page-panel="reports">
+        <article class="panel">
+          <h3 class="section-title">Timeframe</h3>
+          <p class="muted-copy">Export findings by when they first appeared. Day / week / year share the same window as Risk Trends.</p>
+          <div class="window-tabs" role="tablist" aria-label="Report timeframe">
+            <button type="button" class="tab window-tab" data-window="day">Day</button>
+            <button type="button" class="tab window-tab active" data-window="week">Week</button>
+            <button type="button" class="tab window-tab" data-window="year">Year</button>
+          </div>
+          <p id="report-window-copy" class="muted-copy">Load a sample to see findings in this window.</p>
+          <button type="button" class="btn primary" id="export-report">Export CSV</button>
+        </article>
+        <article class="panel">
+          <h3 class="section-title">Triage ROI</h3>
+          <p id="roi-text-reports" class="muted-copy">Upload a scan to see queue reduction versus CVSS-only triage.</p>
+        </article>
+      </section>
+
+      <section id="panel-settings" class="page-panel hidden" data-page-panel="settings">
+        <article class="panel">
+          <h3 class="section-title">Settings</h3>
+          <dl class="settings-list">
+            <div><dt>Live mode</dt><dd id="setting-live">Off</dd></div>
+            <div><dt>NVD API key</dt><dd id="setting-nvd">Not configured</dd></div>
+            <div><dt>Gemini API key</dt><dd id="setting-gemini">Not configured</dd></div>
+            <div>
+              <dt>History snapshot interval</dt>
+              <dd>
+                <select id="history-interval" aria-label="History snapshot interval">
+                  <option value="0">Off</option>
+                  <option value="15">Every 15 minutes</option>
+                  <option value="60">Every hour</option>
+                  <option value="360">Every 6 hours</option>
+                  <option value="1440">Daily</option>
+                </select>
+              </dd>
+            </div>
+          </dl>
+          <p class="muted-copy">Copy <code>.env.example</code> to <code>.env</code>, add your NVD and Gemini keys, set <code>LIVE_MODE=1</code> if you want live enrichment, and restart. Keys are never shown here or returned by the API. Snapshot interval is optional and does not change scores.</p>
+        </article>
+      </section>
+
+      <section id="table-dock" class="panel table-panel" aria-label="Ranked vulnerabilities">
+        <div class="table-toolbar">
+          <div class="view-tabs" role="tablist">
+            <button type="button" class="tab active" id="tab-queue" data-view="queue">Queue</button>
+            <button type="button" class="tab" id="tab-accepted" data-view="accepted">Accepted Risk</button>
+          </div>
+          <div class="quick-load">
+            <button type="button" class="btn" id="dash-load-small">Load small sample</button>
+            <button type="button" class="btn hidden" id="dash-load-ids">IDs-only demo</button>
+          </div>
+        </div>
+        <section class="filters" aria-label="Filters">
+          <label>
+            Asset Owner
+            <select id="filter-owner">
+              <option value="">All owners</option>
+            </select>
+          </label>
+          <label>
+            Business Unit
+            <select id="filter-unit">
+              <option value="">All units</option>
+            </select>
+          </label>
+          <label>
+            Severity
+            <select id="filter-severity">
+              <option value="">All severities</option>
+              <option value="Critical">Critical</option>
+              <option value="High">High</option>
+              <option value="Medium">Medium</option>
+              <option value="Low">Low</option>
+            </select>
+          </label>
+          <label class="checkbox">
+            <input id="filter-kev" type="checkbox" />
+            KEV only
+          </label>
+          <label class="checkbox">
+            <input id="filter-rising" type="checkbox" />
+            Rising Risk only
+          </label>
+          <button id="clear-filters" type="button" class="btn">Clear Filters</button>
+        </section>
+        <div id="empty-state" class="empty-state hidden">
+          <span id="empty-message">No vulnerabilities match the current filters.</span>
+          <button type="button" class="linkish" id="empty-clear">Clear filters</button>
+        </div>
+        <div id="fresh-state" class="empty-state">
+          Upload a scan file or load a sample from Sources to populate the dashboard.
+        </div>
+        <div class="table-wrap">
+          <table id="vuln-table" class="hidden">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>CVE ID</th>
+                <th>Title</th>
+                <th>Severity</th>
+                <th class="sortable" data-sort="priority_score">Score</th>
+                <th class="sortable" data-sort="cvss">CVSS</th>
+                <th class="sortable" data-sort="epss">EPSS</th>
+                <th>Flags</th>
+                <th>Asset</th>
+                <th>Owner</th>
+                <th>Unit</th>
+              </tr>
+            </thead>
+            <tbody id="vuln-body"></tbody>
+          </table>
+          <table id="accepted-table" class="hidden">
+            <thead>
+              <tr>
+                <th>CVE ID</th>
+                <th>Title</th>
+                <th>Severity</th>
+                <th>Accepted by</th>
+                <th>Justification</th>
+                <th>Days remaining</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="accepted-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+cve_id,title,epss,asset_name,asset_criticality,internet_facing,asset_owner,business_unit
+CVE-2021-44228,Log4j RCE,0.97,payment-gateway-01,5,true,Infra Team,Finance
+this is not a valid row at all
+CVE-9999-0001,missing most fields
+not,enough,columns,here
+CVE-2017-0144,EternalBlue,0.5,file-share,3,maybe,Infra Team,Engineering

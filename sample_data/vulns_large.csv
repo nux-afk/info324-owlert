@@ -1,0 +1,401 @@
+cve_id,title,cvss,epss,epss_previous,asset_name,asset_criticality,internet_facing,asset_owner,business_unit,first_seen
+CVE-2020-0796,Windows SMBv3 compression RCE,4.7,0.0279,,web-ope-000,1,true,Cloud Ops,Operations,2026-06-18
+CVE-2022-26134,Atlassian Confluence OGNL RCE,8.3,0.6714,,ci-sal-001,5,true,DBA Team,Sales,2026-06-18
+CVE-2021-3156,Sudo Baron Samedit,9.2,0.0759,,jump-ope-002,1,false,DBA Team,Operations,2026-06-18
+CVE-2016-10033,PHPMailer remote code execution,3.7,0.0417,,mail-sal-003,1,yes,AppSec,Sales,2026-06-18
+CVE-2022-22965,Spring4Shell remote code execution,7.3,0.0922,0.1063,ws-hr-004,1,false,Cloud Ops,HR,2026-06-19
+CVE-2021-4034,Polkit PwnKit privilege escalation,7.5,0.007,,api-hr-005,3,false,SOC Team,HR,2026-06-19
+CVE-2021-4034,Polkit PwnKit privilege escalation,7.7,0.0636,,jump-hr-006,2,false,SOC Team,HR,2026-06-19
+CVE-2017-5638,Apache Struts2 remote code execution,6.0,0.0143,,ci-ope-007,2,true,SOC Team,Operations,2026-06-19
+CVE-2017-0199,Microsoft Office RTF RCE,5.6,0.1369,,ci-hr-008,1,true,Infra Team,HR,2026-06-19
+CVE-2016-10033,PHPMailer remote code execution,5.5,0.3231,,db-ope-009,2,no,Desktop Support,Operations,2026-06-19
+CVE-2016-10033,PHPMailer remote code execution,5.6,0.1494,,db-eng-010,4,false,AppSec,Engineering,2026-06-19
+CVE-2021-41773,Apache HTTP Server path traversal,6.5,0.0306,,ci-fin-011,2,false,Cloud Ops,Finance,2026-06-20
+CVE-2018-7600,Drupalgeddon2 remote code execution,9.4,0.0861,,ws-fin-012,1,false,DBA Team,Finance,2026-06-20
+CVE-2023-44487,HTTP/2 Rapid Reset,8.6,0.0112,,web-ope-013,2,false,SOC Team,Operations,2026-06-20
+CVE-2017-0199,Microsoft Office RTF RCE,6.8,0.1524,,dc-sal-014,1,false,DBA Team,Sales,2026-06-20
+CVE-2015-1635,HTTP.sys remote code execution,5.6,0.1557,,api-fin-015,1,false,Desktop Support,Finance,2026-06-20
+CVE-2017-0199,Microsoft Office RTF RCE,7.5,0.1078,,api-ope-016,2,true,Infra Team,Operations,2026-06-20
+CVE-2022-0847,Dirty Pipe privilege escalation,4.4,0.0951,,ci-sal-017,2,false,Cloud Ops,Sales,2026-06-21
+CVE-2017-0199,Microsoft Office RTF RCE,8.8,0.0201,0.0,app-hr-018,2,false,Desktop Support,HR,2026-06-21
+CVE-2018-7600,Drupalgeddon2 remote code execution,7.6,0.0338,,dc-eng-019,3,false,Cloud Ops,Engineering,2026-06-21
+CVE-2021-41773,Apache HTTP Server path traversal,4.2,0.0135,,vpn-sal-020,1,false,Infra Team,Sales,2026-06-21
+CVE-2018-7600,Drupalgeddon2 remote code execution,7.3,0.0936,,vpn-ope-021,3,false,Cloud Ops,Operations,2026-06-21
+CVE-2023-44487,HTTP/2 Rapid Reset,7.2,0.0659,,app-ope-022,2,false,Desktop Support,Operations,2026-06-21
+CVE-2020-0796,Windows SMBv3 compression RCE,6.9,0.0197,,vpn-eng-023,4,false,Infra Team,Engineering,2026-06-21
+CVE-2018-7600,Drupalgeddon2 remote code execution,7.5,0.0463,,api-sal-024,1,false,Desktop Support,Sales,2026-06-22
+CVE-2021-44228,Log4j remote code execution,9.9,0.8985,,app-ope-025,3,true,Desktop Support,Operations,2026-06-22
+CVE-2014-0160,OpenSSL Heartbleed,2.3,0.001,,ci-hr-026,4,yes,Desktop Support,HR,2026-06-22
+CVE-2022-22965,Spring4Shell remote code execution,5.4,0.3233,,web-eng-027,2,false,AppSec,Engineering,2026-06-22
+CVE-2022-0847,Dirty Pipe privilege escalation,7.8,0.005,,db-sal-028,2,false,Cloud Ops,Sales,2026-06-22
+CVE-2020-1472,Zerologon Netlogon privilege escalation,9.7,0.298,,api-ope-029,3,1,SOC Team,Operations,2026-06-22
+CVE-2021-3156,Sudo Baron Samedit,8.5,0.0619,,dc-sal-030,2,false,DBA Team,Sales,2026-06-22
+CVE-2017-0199,Microsoft Office RTF RCE,8.7,0.0314,,ws-eng-031,2,false,Desktop Support,Engineering,2026-06-23
+CVE-2018-7600,Drupalgeddon2 remote code execution,8.9,0.0073,,api-sal-032,2,false,Cloud Ops,Sales,2026-06-23
+CVE-2022-26134,Atlassian Confluence OGNL RCE,8.9,0.3427,,mail-hr-033,4,true,SOC Team,HR,2026-06-23
+CVE-2021-4034,Polkit PwnKit privilege escalation,7.8,0.0984,,ws-fin-034,3,false,Cloud Ops,Finance,2026-06-23
+CVE-2017-5638,Apache Struts2 remote code execution,1.8,0.3952,,db-sal-035,3,true,Infra Team,Sales,2026-06-23
+CVE-2021-3156,Sudo Baron Samedit,7.9,0.0687,,mail-ope-036,2,false,Cloud Ops,Operations,2026-06-23
+CVE-2021-4034,Polkit PwnKit privilege escalation,8.6,0.0829,,db-hr-037,1,false,Infra Team,HR,2026-06-23
+CVE-2017-5638,Apache Struts2 remote code execution,8.1,0.192,0.0172,api-fin-038,3,false,Infra Team,Finance,2026-06-24
+CVE-2022-22965,Spring4Shell remote code execution,5.4,0.3756,,web-eng-039,5,false,Desktop Support,Engineering,2026-06-24
+CVE-2017-0199,Microsoft Office RTF RCE,8.8,0.3683,0.1439,ws-eng-040,3,false,DBA Team,Engineering,2026-06-24
+CVE-2023-44487,HTTP/2 Rapid Reset,9.2,0.0974,,db-eng-041,3,false,SOC Team,Engineering,2026-06-24
+CVE-2023-44487,HTTP/2 Rapid Reset,8.0,0.0179,,mail-eng-042,2,false,Desktop Support,Engineering,2026-06-24
+CVE-2022-22965,Spring4Shell remote code execution,9.2,0.0859,,jump-ope-043,1,false,SOC Team,Operations,2026-06-24
+CVE-2023-44487,HTTP/2 Rapid Reset,2.8,0.297,,mail-fin-044,4,yes,AppSec,Finance,2026-06-25
+CVE-2022-0847,Dirty Pipe privilege escalation,9.5,0.0536,,db-hr-045,1,false,Infra Team,HR,2026-06-25
+CVE-2017-5638,Apache Struts2 remote code execution,8.5,0.0346,,file-sal-046,2,false,Desktop Support,Sales,2026-06-25
+CVE-2017-0199,Microsoft Office RTF RCE,7.6,0.0709,,ws-sal-047,1,false,Cloud Ops,Sales,2026-06-25
+CVE-2022-22965,Spring4Shell remote code execution,4.6,0.0863,,gw-fin-048,3,false,DBA Team,Finance,2026-06-25
+CVE-2022-0847,Dirty Pipe privilege escalation,8.0,0.0402,,vpn-eng-049,2,false,Cloud Ops,Engineering,2026-06-25
+CVE-2014-0160,OpenSSL Heartbleed,6.6,0.1231,,mail-fin-050,3,false,Cloud Ops,Finance,2026-06-25
+CVE-2014-0160,OpenSSL Heartbleed,5.8,0.0644,,file-eng-051,4,false,DBA Team,Engineering,2026-06-26
+CVE-2017-0199,Microsoft Office RTF RCE,6.9,0.2965,,ws-eng-052,3,yes,Infra Team,Engineering,2026-06-26
+CVE-2023-44487,HTTP/2 Rapid Reset,7.1,0.0245,,app-fin-053,2,false,Cloud Ops,Finance,2026-06-26
+CVE-2016-5195,Dirty COW privilege escalation,8.8,0.0384,,ws-eng-054,2,false,SOC Team,Engineering,2026-06-26
+CVE-2017-0199,Microsoft Office RTF RCE,6.2,0.0213,,app-sal-055,4,true,SOC Team,Sales,2026-06-26
+CVE-2022-1388,F5 BIG-IP iControl REST authentication bypass,9.8,0.335,,file-sal-056,3,yes,DBA Team,Sales,2026-06-26
+CVE-2023-44487,HTTP/2 Rapid Reset,5.9,0.3237,,db-ope-057,5,no,Cloud Ops,Operations,2026-06-26
+CVE-2018-7600,Drupalgeddon2 remote code execution,8.9,0.084,,ws-ope-058,2,false,Cloud Ops,Operations,2026-06-27
+CVE-2018-7600,Drupalgeddon2 remote code execution,7.7,0.0272,,db-fin-059,2,false,Cloud Ops,Finance,2026-06-27
+CVE-2014-0160,OpenSSL Heartbleed,6.0,0.0128,,ci-ope-060,4,false,Cloud Ops,Operations,2026-06-27
+CVE-2023-0669,Fortra GoAnywhere MFT RCE,8.7,0.7889,,app-ope-061,5,true,Cloud Ops,Operations,2026-06-27
+CVE-2023-22515,Atlassian Confluence privilege escalation,8.5,0.523,,dc-sal-062,4,1,DBA Team,Sales,2026-06-27
+CVE-2018-7600,Drupalgeddon2 remote code execution,8.1,0.0029,,gw-ope-063,2,false,DBA Team,Operations,2026-06-27
+CVE-2018-7600,Drupalgeddon2 remote code execution,8.8,0.2404,,db-ope-064,4,true,Infra Team,Operations,2026-06-27
+CVE-2019-5418,Ruby on Rails file content disclosure,7.9,0.0212,,mail-ope-065,2,false,AppSec,Operations,2026-06-28
+CVE-2021-4034,Polkit PwnKit privilege escalation,9.1,0.047,,jump-fin-066,3,false,Cloud Ops,Finance,2026-06-28
+CVE-2021-41773,Apache HTTP Server path traversal,5.9,0.1508,,db-sal-067,2,true,Infra Team,Sales,2026-06-28
+CVE-2018-7600,Drupalgeddon2 remote code execution,5.6,0.0436,,dc-sal-068,3,false,SOC Team,Sales,2026-06-28
+CVE-2022-22965,Spring4Shell remote code execution,9.0,0.0965,,mail-fin-069,1,false,Cloud Ops,Finance,2026-06-28
+CVE-2017-0199,Microsoft Office RTF RCE,4.2,0.3218,,ws-hr-070,1,false,Infra Team,HR,2026-06-28
+CVE-2021-41773,Apache HTTP Server path traversal,5.6,0.0082,,ws-sal-071,4,false,Infra Team,Sales,2026-06-28
+CVE-2021-4034,Polkit PwnKit privilege escalation,8.2,0.0434,,gw-ope-072,2,false,DBA Team,Operations,2026-06-29
+CVE-2019-5418,Ruby on Rails file content disclosure,6.8,0.054,,mail-sal-073,4,false,Desktop Support,Sales,2026-06-29
+CVE-2016-10033,PHPMailer remote code execution,1.7,0.3967,,ws-sal-074,2,no,Cloud Ops,Sales,2026-06-29
+CVE-2020-0796,Windows SMBv3 compression RCE,7.8,0.0488,,mail-hr-075,2,false,AppSec,HR,2026-06-29
+CVE-2022-22965,Spring4Shell remote code execution,5.4,0.2325,,app-ope-076,2,true,SOC Team,Operations,2026-06-29
+CVE-2016-10033,PHPMailer remote code execution,5.9,0.0982,,ci-eng-077,1,true,AppSec,Engineering,2026-06-29
+CVE-2017-5638,Apache Struts2 remote code execution,5.1,0.1107,0.097,jump-sal-078,3,false,DBA Team,Sales,2026-06-30
+CVE-2018-7600,Drupalgeddon2 remote code execution,7.6,0.0121,,gw-fin-079,1,false,AppSec,Finance,2026-06-30
+CVE-2023-44487,HTTP/2 Rapid Reset,4.6,0.1477,,mail-eng-080,3,false,Infra Team,Engineering,2026-06-30
+CVE-2019-5418,Ruby on Rails file content disclosure,8.8,0.0127,0.0408,mail-sal-081,1,false,Infra Team,Sales,2026-06-30
+CVE-2019-5418,Ruby on Rails file content disclosure,6.2,0.0205,,app-ope-082,1,false,Desktop Support,Operations,2026-06-30
+CVE-2020-0796,Windows SMBv3 compression RCE,9.2,0.0114,,api-ope-083,1,false,Desktop Support,Operations,2026-06-30
+CVE-2016-5195,Dirty COW privilege escalation,7.4,0.0563,,api-eng-084,2,false,Infra Team,Engineering,2026-06-30
+CVE-2014-0160,OpenSSL Heartbleed,9.0,0.0226,,app-ope-085,3,false,Desktop Support,Operations,2026-07-01
+CVE-2021-3156,Sudo Baron Samedit,3.4,0.2795,0.3107,mail-eng-086,5,true,SOC Team,Engineering,2026-07-01
+CVE-2019-5418,Ruby on Rails file content disclosure,8.4,0.0157,,app-sal-087,2,false,Desktop Support,Sales,2026-07-01
+CVE-2016-10033,PHPMailer remote code execution,7.7,0.086,,mail-eng-088,1,false,DBA Team,Engineering,2026-07-01
+CVE-2016-5195,Dirty COW privilege escalation,9.0,0.3537,0.0275,ws-eng-089,1,false,Cloud Ops,Engineering,2026-07-01
+CVE-2017-5638,Apache Struts2 remote code execution,1.6,0.0747,,app-fin-090,3,yes,Desktop Support,Finance,2026-07-01
+CVE-2022-22965,Spring4Shell remote code execution,7.7,0.054,,web-sal-091,2,false,Infra Team,Sales,2026-07-01
+CVE-2022-22965,Spring4Shell remote code execution,7.6,0.0091,,web-sal-092,3,false,Cloud Ops,Sales,2026-07-02
+CVE-2016-5195,Dirty COW privilege escalation,5.6,0.3434,,mail-ope-093,2,no,Cloud Ops,Operations,2026-07-02
+CVE-2021-3156,Sudo Baron Samedit,9.0,0.0969,,jump-ope-094,2,false,AppSec,Operations,2026-07-02
+CVE-2021-41773,Apache HTTP Server path traversal,3.6,0.3122,,app-fin-095,3,no,Cloud Ops,Finance,2026-07-02
+CVE-2017-5638,Apache Struts2 remote code execution,9.4,0.0404,,app-sal-096,3,false,Infra Team,Sales,2026-07-02
+CVE-2016-10033,PHPMailer remote code execution,8.6,0.0498,,mail-eng-097,2,false,Infra Team,Engineering,2026-07-02
+CVE-2017-0199,Microsoft Office RTF RCE,9.2,0.0485,,vpn-sal-098,1,false,DBA Team,Sales,2026-07-02
+CVE-2017-5638,Apache Struts2 remote code execution,8.4,0.0093,,ws-fin-099,1,false,Desktop Support,Finance,2026-07-03
+CVE-2018-7600,Drupalgeddon2 remote code execution,3.3,0.3174,,app-eng-100,4,no,Desktop Support,Engineering,2026-07-03
+CVE-2014-0160,OpenSSL Heartbleed,8.5,0.0746,,ci-hr-101,1,false,Infra Team,HR,2026-07-03
+CVE-2023-44487,HTTP/2 Rapid Reset,9.1,0.0283,,ws-sal-102,2,false,Cloud Ops,Sales,2026-07-03
+CVE-2019-5418,Ruby on Rails file content disclosure,8.2,0.0332,,jump-ope-103,3,false,Desktop Support,Operations,2026-07-03
+CVE-2022-22965,Spring4Shell remote code execution,8.0,0.0856,,gw-hr-104,2,false,Infra Team,HR,2026-07-03
+CVE-2017-0199,Microsoft Office RTF RCE,5.1,0.1327,,file-eng-105,2,false,Infra Team,Engineering,2026-07-04
+CVE-2015-1635,HTTP.sys remote code execution,8.0,0.1981,,ci-eng-106,5,no,Infra Team,Engineering,2026-07-04
+CVE-2019-5418,Ruby on Rails file content disclosure,9.0,0.0265,,ws-ope-107,3,false,DBA Team,Operations,2026-07-04
+CVE-2015-1635,HTTP.sys remote code execution,7.9,0.171,,dc-fin-108,3,no,Cloud Ops,Finance,2026-07-04
+CVE-2023-27997,Fortinet FortiOS heap overflow,10.0,0.7727,,app-fin-109,4,true,DBA Team,Finance,2026-07-04
+CVE-2017-5638,Apache Struts2 remote code execution,1.4,0.3583,,db-ope-110,3,yes,AppSec,Operations,2026-07-04
+CVE-2014-0160,OpenSSL Heartbleed,9.0,0.017,,dc-ope-111,1,false,Cloud Ops,Operations,2026-07-04
+CVE-2018-7600,Drupalgeddon2 remote code execution,2.1,0.2075,0.0994,app-fin-112,3,no,AppSec,Finance,2026-07-05
+CVE-2016-5195,Dirty COW privilege escalation,7.2,0.0945,,gw-ope-113,3,false,AppSec,Operations,2026-07-05
+CVE-2021-4034,Polkit PwnKit privilege escalation,9.5,0.0853,0.0971,dc-ope-114,1,false,SOC Team,Operations,2026-07-05
+CVE-2017-5638,Apache Struts2 remote code execution,3.4,0.4401,,ws-sal-115,4,yes,Infra Team,Sales,2026-07-05
+CVE-2020-0796,Windows SMBv3 compression RCE,7.0,0.3748,,vpn-hr-116,3,false,Cloud Ops,HR,2026-07-05
+CVE-2021-3156,Sudo Baron Samedit,8.9,0.0767,,ws-fin-117,3,false,SOC Team,Finance,2026-07-05
+CVE-2017-5638,Apache Struts2 remote code execution,4.1,0.073,,gw-hr-118,2,true,AppSec,HR,2026-07-05
+CVE-2016-10033,PHPMailer remote code execution,8.3,0.0971,,db-hr-119,3,false,Cloud Ops,HR,2026-07-06
+CVE-2021-4034,Polkit PwnKit privilege escalation,8.7,0.1328,0.0072,db-fin-120,3,true,Desktop Support,Finance,2026-07-06
+CVE-2016-10033,PHPMailer remote code execution,6.8,0.441,,web-ope-121,5,yes,Infra Team,Operations,2026-07-06
+CVE-2021-41773,Apache HTTP Server path traversal,8.7,0.0672,,api-hr-122,3,false,Desktop Support,HR,2026-07-06
+CVE-2018-7600,Drupalgeddon2 remote code execution,9.2,0.0561,,ws-fin-123,3,false,SOC Team,Finance,2026-07-06
+CVE-2017-0199,Microsoft Office RTF RCE,5.9,0.0233,,api-ope-124,1,true,AppSec,Operations,2026-07-06
+CVE-2017-0199,Microsoft Office RTF RCE,8.0,0.0371,,ci-sal-125,3,false,DBA Team,Sales,2026-07-06
+CVE-2022-22965,Spring4Shell remote code execution,8.0,0.0099,,mail-ope-126,2,false,Cloud Ops,Operations,2026-07-07
+CVE-2023-22518,Atlassian Confluence improper authorization,8.3,0.5613,,file-hr-127,3,yes,Infra Team,HR,2026-07-07
+CVE-2016-5195,Dirty COW privilege escalation,8.0,0.019,,ws-fin-128,1,false,Desktop Support,Finance,2026-07-07
+CVE-2016-5195,Dirty COW privilege escalation,7.1,0.0787,,vpn-sal-129,1,false,SOC Team,Sales,2026-07-07
+CVE-2022-26134,Atlassian Confluence OGNL RCE,9.1,0.8191,,web-sal-130,3,yes,SOC Team,Sales,2026-07-07
+CVE-2019-5418,Ruby on Rails file content disclosure,5.3,0.3593,,jump-fin-131,1,true,SOC Team,Finance,2026-07-07
+CVE-2016-10033,PHPMailer remote code execution,7.0,0.0265,,file-ope-132,1,false,DBA Team,Operations,2026-07-08
+CVE-2021-41773,Apache HTTP Server path traversal,8.9,0.0513,,vpn-sal-133,1,false,Desktop Support,Sales,2026-07-08
+CVE-2020-0796,Windows SMBv3 compression RCE,6.6,0.1318,,web-fin-134,3,false,DBA Team,Finance,2026-07-08
+CVE-2021-4034,Polkit PwnKit privilege escalation,8.7,0.049,,jump-fin-135,2,false,Infra Team,Finance,2026-07-08
+CVE-2021-41773,Apache HTTP Server path traversal,8.6,0.0585,,dc-ope-136,3,false,AppSec,Operations,2026-07-08
+CVE-2018-7600,Drupalgeddon2 remote code execution,8.1,0.0793,,gw-sal-137,1,false,DBA Team,Sales,2026-07-08
+CVE-2014-0160,OpenSSL Heartbleed,7.6,0.0339,,gw-ope-138,2,false,Desktop Support,Operations,2026-07-08
+CVE-2014-0160,OpenSSL Heartbleed,7.6,0.0954,,api-fin-139,3,false,Desktop Support,Finance,2026-07-09
+CVE-2021-41773,Apache HTTP Server path traversal,8.9,0.0373,,dc-fin-140,1,false,Cloud Ops,Finance,2026-07-09
+CVE-2022-0847,Dirty Pipe privilege escalation,7.3,0.0354,,mail-fin-141,3,false,Desktop Support,Finance,2026-07-09
+CVE-2015-1635,HTTP.sys remote code execution,8.3,0.0155,,jump-fin-142,2,false,SOC Team,Finance,2026-07-09
+CVE-2015-1635,HTTP.sys remote code execution,7.7,0.0226,,dc-sal-143,2,false,Cloud Ops,Sales,2026-07-09
+CVE-2022-0847,Dirty Pipe privilege escalation,9.3,0.0829,,mail-eng-144,2,false,Infra Team,Engineering,2026-07-09
+CVE-2017-5638,Apache Struts2 remote code execution,3.8,0.0816,,gw-eng-145,2,no,Infra Team,Engineering,2026-07-09
+CVE-2020-0796,Windows SMBv3 compression RCE,8.3,0.0376,,jump-eng-146,2,false,AppSec,Engineering,2026-07-10
+CVE-2015-1635,HTTP.sys remote code execution,5.6,0.017,,web-sal-147,1,true,SOC Team,Sales,2026-07-10
+CVE-2017-5638,Apache Struts2 remote code execution,8.1,0.0607,,file-eng-148,2,false,AppSec,Engineering,2026-07-10
+CVE-2014-0160,OpenSSL Heartbleed,8.7,0.0593,,web-hr-149,3,false,DBA Team,HR,2026-07-10
+CVE-2021-3156,Sudo Baron Samedit,7.5,0.0945,,jump-hr-150,1,false,AppSec,HR,2026-07-10
+CVE-2018-7600,Drupalgeddon2 remote code execution,4.5,0.076,,gw-ope-151,2,false,Infra Team,Operations,2026-07-10
+CVE-2017-0144,EternalBlue SMBv1 remote code execution,8.8,0.3045,,ci-sal-152,4,1,Desktop Support,Sales,2026-07-10
+CVE-2014-0160,OpenSSL Heartbleed,8.0,0.0966,,gw-ope-153,1,false,Cloud Ops,Operations,2026-07-11
+CVE-2021-41773,Apache HTTP Server path traversal,7.3,0.0436,,ci-fin-154,2,false,Cloud Ops,Finance,2026-07-11
+CVE-2022-22965,Spring4Shell remote code execution,7.8,0.0168,,file-fin-155,3,false,DBA Team,Finance,2026-07-11
+CVE-2017-0199,Microsoft Office RTF RCE,5.0,0.1916,,mail-eng-156,2,true,Infra Team,Engineering,2026-07-11
+CVE-2021-3156,Sudo Baron Samedit,8.9,0.0075,,dc-ope-157,3,false,Desktop Support,Operations,2026-07-11
+CVE-2018-7600,Drupalgeddon2 remote code execution,6.6,0.1286,0.0048,api-ope-158,3,false,SOC Team,Operations,2026-07-11
+CVE-2016-5195,Dirty COW privilege escalation,7.7,0.0056,,app-hr-159,3,false,Infra Team,HR,2026-07-12
+CVE-2020-0796,Windows SMBv3 compression RCE,7.7,0.0645,,file-sal-160,1,false,Cloud Ops,Sales,2026-07-12
+CVE-2021-3156,Sudo Baron Samedit,9.0,0.0896,,jump-eng-161,2,false,Cloud Ops,Engineering,2026-07-12
+CVE-2022-0847,Dirty Pipe privilege escalation,7.2,0.0104,0.0045,file-fin-162,2,false,DBA Team,Finance,2026-07-12
+CVE-2020-0796,Windows SMBv3 compression RCE,8.1,0.0439,,jump-eng-163,3,false,Cloud Ops,Engineering,2026-07-12
+CVE-2017-5638,Apache Struts2 remote code execution,8.9,0.0679,,api-hr-164,1,false,DBA Team,HR,2026-07-12
+CVE-2022-0847,Dirty Pipe privilege escalation,4.8,0.1447,0.0023,ws-sal-165,2,false,Infra Team,Sales,2026-07-12
+CVE-2015-1635,HTTP.sys remote code execution,8.6,0.0662,,mail-fin-166,1,false,Cloud Ops,Finance,2026-07-13
+CVE-2016-5195,Dirty COW privilege escalation,6.4,0.134,,web-hr-167,1,false,Cloud Ops,HR,2026-07-13
+CVE-2019-5418,Ruby on Rails file content disclosure,3.7,0.3448,,api-eng-168,2,false,SOC Team,Engineering,2026-07-13
+CVE-2023-44487,HTTP/2 Rapid Reset,8.9,0.0835,,dc-hr-169,3,false,Infra Team,HR,2026-07-13
+CVE-2014-0160,OpenSSL Heartbleed,7.5,0.0693,,web-ope-170,3,false,SOC Team,Operations,2026-07-13
+CVE-2016-5195,Dirty COW privilege escalation,6.8,0.1221,,mail-eng-171,4,true,Cloud Ops,Engineering,2026-07-13
+CVE-2023-44487,HTTP/2 Rapid Reset,9.1,0.0368,,mail-ope-172,3,false,Desktop Support,Operations,2026-07-13
+CVE-2022-0847,Dirty Pipe privilege escalation,9.4,0.0817,,web-hr-173,3,false,SOC Team,HR,2026-07-14
+CVE-2021-4034,Polkit PwnKit privilege escalation,9.3,0.0711,,api-hr-174,3,false,Infra Team,HR,2026-07-14
+CVE-2017-5638,Apache Struts2 remote code execution,8.3,0.0831,,jump-ope-175,1,false,SOC Team,Operations,2026-07-14
+CVE-2014-0160,OpenSSL Heartbleed,8.3,0.0236,,web-eng-176,1,false,AppSec,Engineering,2026-07-14
+CVE-2021-41773,Apache HTTP Server path traversal,6.2,0.3561,,gw-ope-177,2,true,AppSec,Operations,2026-07-14
+CVE-2023-44487,HTTP/2 Rapid Reset,5.3,0.0011,,db-eng-178,1,true,AppSec,Engineering,2026-07-14
+CVE-2022-22965,Spring4Shell remote code execution,8.1,0.0776,,web-fin-179,1,false,AppSec,Finance,2026-07-14
+CVE-2016-5195,Dirty COW privilege escalation,5.3,0.0222,,dc-sal-180,4,true,DBA Team,Sales,2026-07-15
+CVE-2019-5418,Ruby on Rails file content disclosure,7.0,0.0353,,ws-eng-181,3,false,Desktop Support,Engineering,2026-07-15
+CVE-2022-0847,Dirty Pipe privilege escalation,1.5,0.2367,,web-ope-182,5,true,Desktop Support,Operations,2026-07-15
+CVE-2015-1635,HTTP.sys remote code execution,7.0,0.0789,,dc-fin-183,2,false,SOC Team,Finance,2026-07-15
+CVE-2015-1635,HTTP.sys remote code execution,7.9,0.0339,,gw-ope-184,3,false,SOC Team,Operations,2026-07-15
+CVE-2019-5418,Ruby on Rails file content disclosure,4.2,0.1552,,web-eng-185,4,true,AppSec,Engineering,2026-07-15
+CVE-2017-0199,Microsoft Office RTF RCE,9.3,0.0515,,web-hr-186,3,false,Desktop Support,HR,2026-07-16
+CVE-2016-10033,PHPMailer remote code execution,9.2,0.0048,,api-hr-187,3,false,AppSec,HR,2026-07-16
+CVE-2014-0160,OpenSSL Heartbleed,6.9,0.4026,,gw-ope-188,4,yes,SOC Team,Operations,2026-07-16
+CVE-2017-0199,Microsoft Office RTF RCE,4.8,0.0165,,db-sal-189,4,true,Desktop Support,Sales,2026-07-16
+CVE-2015-1635,HTTP.sys remote code execution,7.8,0.0296,,db-ope-190,2,false,Cloud Ops,Operations,2026-07-16
+CVE-2015-1635,HTTP.sys remote code execution,8.8,0.0912,,ws-hr-191,3,false,Desktop Support,HR,2026-07-16
+CVE-2020-0796,Windows SMBv3 compression RCE,8.6,0.0363,,web-eng-192,3,false,DBA Team,Engineering,2026-07-16
+CVE-2021-3156,Sudo Baron Samedit,5.3,0.0252,,dc-ope-193,2,false,AppSec,Operations,2026-07-17
+CVE-2021-21985,VMware vCenter Server RCE,9.3,0.9142,,db-sal-194,4,yes,Infra Team,Sales,2026-07-17
+CVE-2014-0160,OpenSSL Heartbleed,7.7,0.0961,,app-eng-195,1,false,DBA Team,Engineering,2026-07-17
+CVE-2017-0199,Microsoft Office RTF RCE,7.7,0.026,,mail-sal-196,2,false,SOC Team,Sales,2026-07-17
+CVE-2018-7600,Drupalgeddon2 remote code execution,7.3,0.3282,0.1637,api-ope-197,1,false,DBA Team,Operations,2026-07-17
+CVE-2021-4034,Polkit PwnKit privilege escalation,6.3,0.3193,,gw-eng-198,5,yes,AppSec,Engineering,2026-07-17
+CVE-2022-22965,Spring4Shell remote code execution,6.3,0.1018,,app-eng-199,1,true,SOC Team,Engineering,2026-07-17
+CVE-2023-22518,Atlassian Confluence improper authorization,8.8,0.9381,,mail-fin-200,3,1,Infra Team,Finance,2026-07-18
+CVE-2022-22965,Spring4Shell remote code execution,5.5,0.1538,,app-fin-201,1,true,AppSec,Finance,2026-07-18
+CVE-2022-0847,Dirty Pipe privilege escalation,9.2,0.078,,db-eng-202,3,false,Cloud Ops,Engineering,2026-07-18
+CVE-2017-0199,Microsoft Office RTF RCE,7.7,0.2331,,gw-hr-203,3,false,SOC Team,HR,2026-07-18
+CVE-2022-0847,Dirty Pipe privilege escalation,7.8,0.1128,,dc-hr-204,5,yes,SOC Team,HR,2026-07-18
+CVE-2022-0847,Dirty Pipe privilege escalation,5.7,0.1161,,web-fin-205,2,false,Cloud Ops,Finance,2026-07-18
+CVE-2016-5195,Dirty COW privilege escalation,4.8,0.0422,,mail-sal-206,4,true,Desktop Support,Sales,2026-07-18
+CVE-2017-5638,Apache Struts2 remote code execution,9.0,0.3178,0.1102,gw-fin-207,2,false,Desktop Support,Finance,2026-07-19
+CVE-2024-4577,PHP CGI argument injection,8.7,0.5751,,gw-hr-208,4,1,SOC Team,HR,2026-07-19
+CVE-2021-4034,Polkit PwnKit privilege escalation,8.0,0.0761,,jump-fin-209,3,false,Cloud Ops,Finance,2026-07-19
+CVE-2021-41773,Apache HTTP Server path traversal,7.6,0.0097,,ci-sal-210,2,false,Desktop Support,Sales,2026-07-19
+CVE-2021-4034,Polkit PwnKit privilege escalation,7.5,0.4202,,file-ope-211,3,false,SOC Team,Operations,2026-07-19
+CVE-2017-0199,Microsoft Office RTF RCE,7.1,0.0945,,vpn-eng-212,3,false,Desktop Support,Engineering,2026-07-19
+CVE-2020-0796,Windows SMBv3 compression RCE,8.2,0.0882,,mail-ope-213,3,false,DBA Team,Operations,2026-07-19
+CVE-2021-4034,Polkit PwnKit privilege escalation,7.3,0.0264,,web-hr-214,2,false,Desktop Support,HR,2026-07-20
+CVE-2021-3156,Sudo Baron Samedit,7.9,0.0289,,file-ope-215,2,false,Cloud Ops,Operations,2026-07-20
+CVE-2021-3156,Sudo Baron Samedit,4.3,0.195,,jump-sal-216,4,false,AppSec,Sales,2026-07-20
+CVE-2016-10033,PHPMailer remote code execution,8.0,0.004,,app-hr-217,1,false,SOC Team,HR,2026-07-20
+CVE-2019-5418,Ruby on Rails file content disclosure,8.3,0.0328,,ci-eng-218,3,false,AppSec,Engineering,2026-07-20
+CVE-2022-22965,Spring4Shell remote code execution,5.7,0.2283,,mail-sal-219,5,no,DBA Team,Sales,2026-07-20
+CVE-2020-0796,Windows SMBv3 compression RCE,8.7,0.098,,dc-fin-220,3,false,AppSec,Finance,2026-07-21
+CVE-2016-5195,Dirty COW privilege escalation,6.3,0.1155,,ws-sal-221,1,false,SOC Team,Sales,2026-07-21
+CVE-2023-44487,HTTP/2 Rapid Reset,2.2,0.3063,,app-fin-222,1,true,SOC Team,Finance,2026-07-21
+CVE-2019-5418,Ruby on Rails file content disclosure,7.5,0.0502,,gw-fin-223,3,false,Desktop Support,Finance,2026-07-21
+CVE-2016-10033,PHPMailer remote code execution,9.5,0.0478,,app-eng-224,2,false,AppSec,Engineering,2026-07-21
+CVE-2015-1635,HTTP.sys remote code execution,8.7,0.0868,,dc-hr-225,3,false,DBA Team,HR,2026-07-21
+CVE-2016-10033,PHPMailer remote code execution,7.7,0.0941,,gw-eng-226,2,false,AppSec,Engineering,2026-07-21
+CVE-2015-1635,HTTP.sys remote code execution,8.4,0.0934,,api-hr-227,3,false,AppSec,HR,2026-07-22
+CVE-2022-0847,Dirty Pipe privilege escalation,9.5,0.0818,,mail-fin-228,1,false,AppSec,Finance,2026-07-22
+CVE-2021-41773,Apache HTTP Server path traversal,8.1,0.0256,,file-eng-229,2,false,SOC Team,Engineering,2026-07-22
+CVE-2022-0847,Dirty Pipe privilege escalation,4.4,0.1231,,vpn-sal-230,2,true,Infra Team,Sales,2026-07-22
+CVE-2020-0796,Windows SMBv3 compression RCE,7.8,0.0472,,file-fin-231,3,false,SOC Team,Finance,2026-07-22
+CVE-2019-5418,Ruby on Rails file content disclosure,9.3,0.0878,,mail-eng-232,2,false,DBA Team,Engineering,2026-07-22
+CVE-2016-5195,Dirty COW privilege escalation,8.9,0.0652,,db-fin-233,1,false,Cloud Ops,Finance,2026-07-22
+CVE-2021-4034,Polkit PwnKit privilege escalation,9.3,0.0997,,gw-eng-234,2,false,Desktop Support,Engineering,2026-07-23
+CVE-2017-0199,Microsoft Office RTF RCE,7.1,0.0298,,mail-hr-235,3,false,Infra Team,HR,2026-07-23
+CVE-2016-5195,Dirty COW privilege escalation,8.2,0.0939,,vpn-hr-236,3,false,Desktop Support,HR,2026-07-23
+CVE-2015-1635,HTTP.sys remote code execution,8.1,0.0257,,mail-hr-237,1,false,Infra Team,HR,2026-07-23
+CVE-2023-44487,HTTP/2 Rapid Reset,8.5,0.0639,,jump-sal-238,2,false,Desktop Support,Sales,2026-07-23
+CVE-2016-5195,Dirty COW privilege escalation,9.5,0.0477,,ci-hr-239,1,false,Infra Team,HR,2026-07-23
+CVE-2023-44487,HTTP/2 Rapid Reset,7.8,0.0582,,ws-hr-240,3,false,Infra Team,HR,2026-07-23
+CVE-2016-10033,PHPMailer remote code execution,7.3,0.0307,,gw-sal-241,2,false,DBA Team,Sales,2026-07-24
+CVE-2022-22965,Spring4Shell remote code execution,9.3,0.0295,,db-eng-242,3,false,SOC Team,Engineering,2026-07-24
+CVE-2018-7600,Drupalgeddon2 remote code execution,5.8,0.0832,,api-sal-243,4,true,SOC Team,Sales,2026-07-24
+CVE-2022-0847,Dirty Pipe privilege escalation,4.2,0.1128,,db-sal-244,1,true,Cloud Ops,Sales,2026-07-24
+CVE-2021-4034,Polkit PwnKit privilege escalation,7.3,0.4145,0.2485,file-fin-245,3,false,Desktop Support,Finance,2026-07-24
+CVE-2020-0796,Windows SMBv3 compression RCE,8.3,0.0457,,ws-ope-246,1,false,Cloud Ops,Operations,2026-07-24
+CVE-2022-22965,Spring4Shell remote code execution,7.6,0.0003,,web-fin-247,1,false,Cloud Ops,Finance,2026-07-25
+CVE-2022-22965,Spring4Shell remote code execution,9.5,0.0935,,mail-fin-248,1,false,Desktop Support,Finance,2026-07-25
+CVE-2023-44487,HTTP/2 Rapid Reset,8.6,0.0729,0.0422,app-ope-249,2,false,AppSec,Operations,2026-07-25
+CVE-2017-0199,Microsoft Office RTF RCE,7.2,0.2363,0.1346,api-hr-250,3,false,SOC Team,HR,2026-07-25
+CVE-2022-0847,Dirty Pipe privilege escalation,7.3,0.0979,,app-hr-251,1,false,Infra Team,HR,2026-07-25
+CVE-2022-0847,Dirty Pipe privilege escalation,7.9,0.023,,mail-eng-252,2,false,AppSec,Engineering,2026-07-25
+CVE-2017-0199,Microsoft Office RTF RCE,4.3,0.1619,,api-eng-253,4,true,SOC Team,Engineering,2026-07-25
+CVE-2020-0796,Windows SMBv3 compression RCE,8.7,0.0872,,ci-fin-254,1,false,DBA Team,Finance,2026-07-26
+CVE-2022-0847,Dirty Pipe privilege escalation,9.2,0.0056,,gw-eng-255,3,false,AppSec,Engineering,2026-07-26
+CVE-2021-3156,Sudo Baron Samedit,8.7,0.0321,,vpn-sal-256,2,false,SOC Team,Sales,2026-07-26
+CVE-2017-5638,Apache Struts2 remote code execution,9.4,0.088,,file-ope-257,1,false,DBA Team,Operations,2026-07-26
+CVE-2015-1635,HTTP.sys remote code execution,6.4,0.3536,,mail-eng-258,3,no,Desktop Support,Engineering,2026-07-26
+CVE-2023-44487,HTTP/2 Rapid Reset,7.6,0.0225,,web-ope-259,3,false,SOC Team,Operations,2026-07-26
+CVE-2014-0160,OpenSSL Heartbleed,7.3,0.0243,,app-fin-260,1,false,AppSec,Finance,2026-07-26
+CVE-2021-41773,Apache HTTP Server path traversal,9.1,0.0052,,dc-sal-261,2,false,DBA Team,Sales,2026-07-27
+CVE-2019-19781,Citrix ADC/NetScaler remote code execution,8.2,0.7832,,app-eng-262,5,1,Cloud Ops,Engineering,2026-07-27
+CVE-2017-0199,Microsoft Office RTF RCE,9.4,0.0015,,gw-fin-263,1,false,DBA Team,Finance,2026-07-27
+CVE-2018-7600,Drupalgeddon2 remote code execution,6.6,0.3167,,mail-hr-264,4,false,Cloud Ops,HR,2026-07-27
+CVE-2022-0847,Dirty Pipe privilege escalation,4.9,0.0719,,jump-ope-265,4,false,Infra Team,Operations,2026-07-27
+CVE-2015-1635,HTTP.sys remote code execution,7.1,0.0864,,mail-fin-266,3,false,SOC Team,Finance,2026-07-27
+CVE-2021-3156,Sudo Baron Samedit,8.0,0.0152,,dc-ope-267,2,false,SOC Team,Operations,2026-07-27
+CVE-2018-7600,Drupalgeddon2 remote code execution,9.4,0.0338,,app-ope-268,2,false,DBA Team,Operations,2026-07-28
+CVE-2023-44487,HTTP/2 Rapid Reset,7.3,0.0547,,file-fin-269,1,false,Cloud Ops,Finance,2026-07-28
+CVE-2019-19781,Citrix ADC/NetScaler remote code execution,9.9,0.7178,,api-eng-270,3,yes,SOC Team,Engineering,2026-07-28
+CVE-2020-0796,Windows SMBv3 compression RCE,8.1,0.006,,app-sal-271,3,false,DBA Team,Sales,2026-07-28
+CVE-2020-0796,Windows SMBv3 compression RCE,8.4,0.0012,,file-hr-272,3,false,DBA Team,HR,2026-07-28
+CVE-2020-0796,Windows SMBv3 compression RCE,8.7,0.0431,,file-fin-273,1,false,Infra Team,Finance,2026-07-28
+CVE-2016-10033,PHPMailer remote code execution,7.6,0.0354,,ci-hr-274,2,false,Infra Team,HR,2026-07-29
+CVE-2016-10033,PHPMailer remote code execution,2.8,0.3078,,ci-ope-275,1,true,Infra Team,Operations,2026-07-29
+CVE-2018-7600,Drupalgeddon2 remote code execution,7.0,0.0171,,dc-hr-276,2,false,Desktop Support,HR,2026-07-29
+CVE-2021-41773,Apache HTTP Server path traversal,8.4,0.1034,,api-fin-277,5,no,AppSec,Finance,2026-07-29
+CVE-2017-5638,Apache Struts2 remote code execution,5.5,0.0148,,db-sal-278,3,true,SOC Team,Sales,2026-07-29
+CVE-2022-22965,Spring4Shell remote code execution,8.4,0.1347,,ws-ope-279,5,false,Cloud Ops,Operations,2026-07-29
+CVE-2015-1635,HTTP.sys remote code execution,8.8,0.079,,file-fin-280,3,false,DBA Team,Finance,2026-07-29
+CVE-2015-1635,HTTP.sys remote code execution,8.1,0.0839,,dc-sal-281,2,false,Cloud Ops,Sales,2026-07-30
+CVE-2023-44487,HTTP/2 Rapid Reset,8.6,0.0784,,jump-eng-282,2,false,Desktop Support,Engineering,2026-07-30
+CVE-2014-0160,OpenSSL Heartbleed,8.7,0.0661,,vpn-hr-283,1,false,Cloud Ops,HR,2026-07-30
+CVE-2021-41773,Apache HTTP Server path traversal,7.9,0.0784,,jump-ope-284,1,false,DBA Team,Operations,2026-07-30
+CVE-2021-41773,Apache HTTP Server path traversal,7.8,0.036,,api-eng-285,2,false,Infra Team,Engineering,2026-07-30
+CVE-2018-7600,Drupalgeddon2 remote code execution,8.3,0.0103,,api-sal-286,1,false,AppSec,Sales,2026-07-30
+CVE-2023-44487,HTTP/2 Rapid Reset,8.0,0.0292,,vpn-sal-287,2,false,Infra Team,Sales,2026-07-30
+CVE-2019-5418,Ruby on Rails file content disclosure,4.5,0.0538,,db-fin-288,3,false,SOC Team,Finance,2026-07-31
+CVE-2014-0160,OpenSSL Heartbleed,9.0,0.4135,0.224,dc-ope-289,1,false,DBA Team,Operations,2026-07-31
+CVE-2018-7600,Drupalgeddon2 remote code execution,7.8,0.0949,,jump-ope-290,2,false,Cloud Ops,Operations,2026-07-31
+CVE-2014-0160,OpenSSL Heartbleed,6.5,0.1948,,gw-sal-291,2,false,AppSec,Sales,2026-07-31
+CVE-2015-1635,HTTP.sys remote code execution,8.0,0.0319,,dc-ope-292,3,false,DBA Team,Operations,2026-07-31
+CVE-2015-1635,HTTP.sys remote code execution,9.0,0.0393,0.0675,dc-eng-293,1,false,Cloud Ops,Engineering,2026-07-31
+CVE-2019-5418,Ruby on Rails file content disclosure,5.6,0.1906,,gw-hr-294,4,true,Desktop Support,HR,2026-07-31
+CVE-2023-0669,Fortra GoAnywhere MFT RCE,9.3,0.3474,,gw-eng-295,4,true,AppSec,Engineering,2026-08-01
+CVE-2014-0160,OpenSSL Heartbleed,9.5,0.0479,,gw-sal-296,2,false,Cloud Ops,Sales,2026-08-01
+CVE-2020-0796,Windows SMBv3 compression RCE,5.0,0.1791,,db-hr-297,1,true,SOC Team,HR,2026-08-01
+CVE-2020-0796,Windows SMBv3 compression RCE,8.6,0.3452,0.1273,web-fin-298,2,false,Desktop Support,Finance,2026-08-01
+CVE-2016-10033,PHPMailer remote code execution,8.3,0.0581,,jump-ope-299,3,false,SOC Team,Operations,2026-08-01
+CVE-2023-44487,HTTP/2 Rapid Reset,6.0,0.0301,,ci-hr-300,1,false,Infra Team,HR,2026-08-01
+CVE-2021-41773,Apache HTTP Server path traversal,9.4,0.0142,,vpn-ope-301,2,false,AppSec,Operations,2026-08-02
+CVE-2015-1635,HTTP.sys remote code execution,8.1,0.2014,0.0902,web-hr-302,2,false,Infra Team,HR,2026-08-02
+CVE-2021-41773,Apache HTTP Server path traversal,7.9,0.0109,,file-eng-303,1,false,DBA Team,Engineering,2026-08-02
+CVE-2019-5418,Ruby on Rails file content disclosure,8.1,0.0462,,db-eng-304,2,false,DBA Team,Engineering,2026-08-02
+CVE-2014-0160,OpenSSL Heartbleed,8.8,0.0883,,ci-ope-305,2,false,Cloud Ops,Operations,2026-08-02
+CVE-2022-26134,Atlassian Confluence OGNL RCE,8.3,0.7766,,db-sal-306,3,1,Infra Team,Sales,2026-08-02
+CVE-2016-10033,PHPMailer remote code execution,7.7,0.0863,,dc-hr-307,3,false,DBA Team,HR,2026-08-02
+CVE-2014-0160,OpenSSL Heartbleed,7.9,0.0846,,dc-hr-308,3,false,SOC Team,HR,2026-08-03
+CVE-2016-5195,Dirty COW privilege escalation,7.3,0.0305,,file-eng-309,1,false,AppSec,Engineering,2026-08-03
+CVE-2021-3156,Sudo Baron Samedit,8.0,0.0186,,file-eng-310,3,false,Cloud Ops,Engineering,2026-08-03
+CVE-2017-5638,Apache Struts2 remote code execution,7.8,0.0451,,app-fin-311,1,false,AppSec,Finance,2026-08-03
+CVE-2021-4034,Polkit PwnKit privilege escalation,8.4,0.0653,,ci-ope-312,2,false,DBA Team,Operations,2026-08-03
+CVE-2018-7600,Drupalgeddon2 remote code execution,7.2,0.3262,0.0502,mail-fin-313,1,false,AppSec,Finance,2026-08-03
+CVE-2017-5638,Apache Struts2 remote code execution,8.1,0.0743,0.0631,api-sal-314,2,false,Cloud Ops,Sales,2026-08-03
+CVE-2017-5638,Apache Struts2 remote code execution,6.4,0.2783,0.1497,ci-eng-315,1,false,Cloud Ops,Engineering,2026-08-04
+CVE-2021-4034,Polkit PwnKit privilege escalation,4.7,0.175,,api-hr-316,1,false,AppSec,HR,2026-08-04
+CVE-2021-41773,Apache HTTP Server path traversal,4.7,0.1621,,db-sal-317,3,false,SOC Team,Sales,2026-08-04
+CVE-2021-4034,Polkit PwnKit privilege escalation,7.1,0.0351,,db-sal-318,2,false,Cloud Ops,Sales,2026-08-04
+CVE-2022-22965,Spring4Shell remote code execution,8.4,0.0952,,db-fin-319,3,false,DBA Team,Finance,2026-08-04
+CVE-2023-44487,HTTP/2 Rapid Reset,7.1,0.0277,,vpn-eng-320,3,false,SOC Team,Engineering,2026-08-04
+CVE-2015-1635,HTTP.sys remote code execution,7.1,0.3043,,ws-hr-321,4,false,Cloud Ops,HR,2026-08-04
+CVE-2018-7600,Drupalgeddon2 remote code execution,9.0,0.0769,,gw-hr-322,2,false,Cloud Ops,HR,2026-08-05
+CVE-2015-1635,HTTP.sys remote code execution,8.2,0.0582,,ws-ope-323,3,false,Infra Team,Operations,2026-08-05
+CVE-2015-1635,HTTP.sys remote code execution,7.4,0.179,,jump-hr-324,4,false,Desktop Support,HR,2026-08-05
+CVE-2015-1635,HTTP.sys remote code execution,7.3,0.3346,0.1274,web-fin-325,2,false,DBA Team,Finance,2026-08-05
+CVE-2023-44487,HTTP/2 Rapid Reset,1.1,0.4182,,ci-fin-326,2,no,Desktop Support,Finance,2026-08-05
+CVE-2022-22965,Spring4Shell remote code execution,8.1,0.1358,,mail-hr-327,3,true,DBA Team,HR,2026-08-05
+CVE-2016-5195,Dirty COW privilege escalation,2.3,0.1784,,gw-fin-328,3,false,Desktop Support,Finance,2026-08-06
+CVE-2016-10033,PHPMailer remote code execution,7.3,0.0226,,web-fin-329,3,false,Desktop Support,Finance,2026-08-06
+CVE-2021-4034,Polkit PwnKit privilege escalation,9.2,0.0694,,ci-eng-330,2,false,Infra Team,Engineering,2026-08-06
+CVE-2023-44487,HTTP/2 Rapid Reset,7.8,0.0881,,ws-eng-331,1,false,Desktop Support,Engineering,2026-08-06
+CVE-2019-5418,Ruby on Rails file content disclosure,8.4,0.061,,gw-hr-332,1,false,Desktop Support,HR,2026-08-06
+CVE-2022-22965,Spring4Shell remote code execution,8.0,0.0687,,db-fin-333,1,false,Infra Team,Finance,2026-08-06
+CVE-2021-3156,Sudo Baron Samedit,5.0,0.0859,,vpn-fin-334,2,true,AppSec,Finance,2026-08-06
+CVE-2021-3156,Sudo Baron Samedit,4.8,0.1883,,dc-sal-335,1,false,SOC Team,Sales,2026-08-07
+CVE-2022-22965,Spring4Shell remote code execution,8.6,0.0784,,api-ope-336,1,false,Desktop Support,Operations,2026-08-07
+CVE-2016-5195,Dirty COW privilege escalation,8.3,0.0978,,ci-eng-337,2,false,AppSec,Engineering,2026-08-07
+CVE-2021-3156,Sudo Baron Samedit,8.4,0.0173,,dc-fin-338,2,false,Infra Team,Finance,2026-08-07
+CVE-2021-34473,Microsoft Exchange ProxyShell RCE,8.3,0.8958,,ci-sal-339,4,1,AppSec,Sales,2026-08-07
+CVE-2014-0160,OpenSSL Heartbleed,8.3,0.0616,,api-hr-340,2,false,Infra Team,HR,2026-08-07
+CVE-2016-10033,PHPMailer remote code execution,2.2,0.147,,gw-ope-341,5,true,AppSec,Operations,2026-08-07
+CVE-2016-10033,PHPMailer remote code execution,7.2,0.0434,,web-sal-342,2,false,Cloud Ops,Sales,2026-08-08
+CVE-2022-22965,Spring4Shell remote code execution,4.5,0.0025,,jump-ope-343,2,true,SOC Team,Operations,2026-08-08
+CVE-2023-44487,HTTP/2 Rapid Reset,3.1,0.1673,0.0329,ci-hr-344,3,true,Infra Team,HR,2026-08-08
+CVE-2021-41773,Apache HTTP Server path traversal,9.4,0.0628,,jump-sal-345,2,false,Desktop Support,Sales,2026-08-08
+CVE-2021-26084,Atlassian Confluence OGNL injection,8.6,0.4286,,vpn-fin-346,3,1,DBA Team,Finance,2026-08-08
+CVE-2020-0796,Windows SMBv3 compression RCE,9.2,0.0245,,db-ope-347,2,false,AppSec,Operations,2026-08-08
+CVE-2021-4034,Polkit PwnKit privilege escalation,9.0,0.0714,,jump-eng-348,3,false,Desktop Support,Engineering,2026-08-08
+CVE-2017-0199,Microsoft Office RTF RCE,4.8,0.0156,,db-fin-349,3,true,Cloud Ops,Finance,2026-08-09
+CVE-2022-0847,Dirty Pipe privilege escalation,8.6,0.031,,api-hr-350,4,yes,AppSec,HR,2026-08-09
+CVE-2020-0796,Windows SMBv3 compression RCE,7.7,0.0785,,app-eng-351,3,false,Cloud Ops,Engineering,2026-08-09
+CVE-2018-7600,Drupalgeddon2 remote code execution,7.2,0.3296,,ci-fin-352,5,false,SOC Team,Finance,2026-08-09
+CVE-2023-22515,Atlassian Confluence privilege escalation,9.2,0.7354,,gw-ope-353,3,yes,Infra Team,Operations,2026-08-09
+CVE-2021-41773,Apache HTTP Server path traversal,9.5,0.042,,api-hr-354,1,false,SOC Team,HR,2026-08-09
+CVE-2022-22954,VMware Workspace ONE SSTI RCE,9.8,0.6138,,dc-fin-355,5,yes,Desktop Support,Finance,2026-08-09
+CVE-2019-5418,Ruby on Rails file content disclosure,5.1,0.1184,,vpn-eng-356,1,false,DBA Team,Engineering,2026-08-10
+CVE-2021-4034,Polkit PwnKit privilege escalation,9.0,0.0701,,app-hr-357,3,false,AppSec,HR,2026-08-10
+CVE-2021-41773,Apache HTTP Server path traversal,2.1,0.3466,,app-eng-358,1,false,Infra Team,Engineering,2026-08-10
+CVE-2014-0160,OpenSSL Heartbleed,7.9,0.077,,mail-ope-359,2,false,AppSec,Operations,2026-08-10
+CVE-2021-41773,Apache HTTP Server path traversal,8.7,0.0826,,vpn-fin-360,3,false,Cloud Ops,Finance,2026-08-10
+CVE-2015-1635,HTTP.sys remote code execution,8.8,0.0968,0.0576,ws-fin-361,2,false,Cloud Ops,Finance,2026-08-10
+CVE-2021-4034,Polkit PwnKit privilege escalation,1.2,0.182,,api-ope-362,4,false,Infra Team,Operations,2026-08-11
+CVE-2019-5418,Ruby on Rails file content disclosure,7.2,0.0781,,ci-eng-363,1,false,SOC Team,Engineering,2026-08-11
+CVE-2016-5195,Dirty COW privilege escalation,1.7,0.2638,0.2937,ws-eng-364,1,true,Infra Team,Engineering,2026-08-11
+CVE-2019-5418,Ruby on Rails file content disclosure,9.1,0.0809,,web-ope-365,1,false,Infra Team,Operations,2026-08-11
+CVE-2021-3156,Sudo Baron Samedit,8.8,0.0496,,db-ope-366,2,false,DBA Team,Operations,2026-08-11
+CVE-2017-0199,Microsoft Office RTF RCE,7.7,0.0883,,dc-sal-367,1,false,Cloud Ops,Sales,2026-08-11
+CVE-2017-5638,Apache Struts2 remote code execution,9.2,0.0479,,db-ope-368,1,false,AppSec,Operations,2026-08-11
+CVE-2016-5195,Dirty COW privilege escalation,5.2,0.2838,,app-hr-369,5,true,Desktop Support,HR,2026-08-12
+CVE-2018-7600,Drupalgeddon2 remote code execution,8.4,0.0322,,jump-fin-370,2,false,SOC Team,Finance,2026-08-12
+CVE-2020-0796,Windows SMBv3 compression RCE,7.2,0.0264,,db-eng-371,4,yes,Cloud Ops,Engineering,2026-08-12
+CVE-2016-5195,Dirty COW privilege escalation,8.3,0.0791,,dc-eng-372,3,false,Infra Team,Engineering,2026-08-12
+CVE-2023-44487,HTTP/2 Rapid Reset,9.3,0.0992,,dc-eng-373,1,false,SOC Team,Engineering,2026-08-12
+CVE-2022-22965,Spring4Shell remote code execution,6.7,0.0056,,app-eng-374,3,true,Cloud Ops,Engineering,2026-08-12
+CVE-2019-5418,Ruby on Rails file content disclosure,7.2,0.0233,,app-sal-375,1,false,Infra Team,Sales,2026-08-12
+CVE-2021-45046,Log4j incomplete fix remote code execution,9.6,0.4885,,db-fin-376,3,yes,Infra Team,Finance,2026-08-13
+CVE-2017-0199,Microsoft Office RTF RCE,7.3,0.3116,0.019,gw-hr-377,2,false,Infra Team,HR,2026-08-13
+CVE-2014-0160,OpenSSL Heartbleed,7.8,0.0323,,ws-ope-378,1,false,DBA Team,Operations,2026-08-13
+CVE-2016-5195,Dirty COW privilege escalation,8.8,0.0562,,ws-eng-379,3,false,AppSec,Engineering,2026-08-13
+CVE-2019-5418,Ruby on Rails file content disclosure,8.8,0.0295,,gw-fin-380,1,false,DBA Team,Finance,2026-08-13
+CVE-2014-0160,OpenSSL Heartbleed,7.2,0.2554,,ws-eng-381,2,yes,Cloud Ops,Engineering,2026-08-13
+CVE-2017-0199,Microsoft Office RTF RCE,7.8,0.0078,,ws-eng-382,2,false,AppSec,Engineering,2026-08-13
+CVE-2021-41773,Apache HTTP Server path traversal,6.4,0.3282,,vpn-hr-383,3,no,Infra Team,HR,2026-08-14
+CVE-2021-41773,Apache HTTP Server path traversal,9.0,0.072,,gw-ope-384,1,false,Desktop Support,Operations,2026-08-14
+CVE-2019-5418,Ruby on Rails file content disclosure,4.9,0.1704,,dc-ope-385,5,no,Infra Team,Operations,2026-08-14
+CVE-2016-5195,Dirty COW privilege escalation,8.1,0.0799,,jump-fin-386,1,false,AppSec,Finance,2026-08-14
+CVE-2021-41773,Apache HTTP Server path traversal,7.4,0.2805,0.0183,api-sal-387,3,false,Infra Team,Sales,2026-08-14
+CVE-2021-3156,Sudo Baron Samedit,6.6,0.1941,,api-fin-388,2,no,SOC Team,Finance,2026-08-14
+CVE-2016-10033,PHPMailer remote code execution,8.4,0.0926,,mail-hr-389,3,false,AppSec,HR,2026-08-15
+CVE-2020-0796,Windows SMBv3 compression RCE,8.4,0.0491,,ci-fin-390,1,false,AppSec,Finance,2026-08-15
+CVE-2021-4034,Polkit PwnKit privilege escalation,5.7,0.0399,,api-hr-391,1,true,SOC Team,HR,2026-08-15
+CVE-2021-41773,Apache HTTP Server path traversal,8.0,0.0489,,ws-fin-392,3,false,AppSec,Finance,2026-08-15
+CVE-2019-5418,Ruby on Rails file content disclosure,8.0,0.0187,,app-ope-393,1,false,AppSec,Operations,2026-08-15
+CVE-2021-4034,Polkit PwnKit privilege escalation,7.2,0.0752,,ws-fin-394,3,false,Infra Team,Finance,2026-08-15
+CVE-2022-0847,Dirty Pipe privilege escalation,8.9,0.0228,,ci-sal-395,1,false,Desktop Support,Sales,2026-08-15
+CVE-2016-5195,Dirty COW privilege escalation,4.8,0.3967,,gw-ope-396,4,yes,Infra Team,Operations,2026-08-16
+CVE-2021-21985,VMware vCenter Server RCE,8.1,0.78,,db-eng-397,3,true,SOC Team,Engineering,2026-08-16
+CVE-2020-1472,Zerologon Netlogon privilege escalation,10.0,0.5548,,jump-hr-398,5,true,Cloud Ops,HR,2026-08-16
+CVE-2017-0199,Microsoft Office RTF RCE,4.3,0.1113,,web-ope-399,3,false,Cloud Ops,Operations,2026-08-16
